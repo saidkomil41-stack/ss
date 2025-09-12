@@ -89,6 +89,7 @@ transition: 0,8s ease-in-out;
 }
 .hero__btn:hover{
     background-color: rgba(69, 143, 246, 1);
+    color: white;
 }
 .t{
 color: rgba(0, 0, 0, 1);
@@ -190,4 +191,190 @@ text-align: center;
 padding-top: 76px;
 text-align: center;
 
+}
+.wraperper{
+    margin-top: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.zagalovkf{
+    color: rgba(0, 0, 0, 1);
+
+font-family: Mulish;
+font-size: 36px;
+font-weight: 200;
+line-height: 56px;
+letter-spacing: 0%;
+text-align: left;
+padding-left: 117px;
+}
+.matn{
+    color: rgba(125, 121, 135, 1);
+
+font-family: Mulish;
+font-size: 18px;
+font-weight: 200;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: left;
+padding-left: 117px;
+}
+.sssssss{
+    width: 201.92px;
+height: 56.74px;
+border-radius: 55px;
+border: 1.4px solid rgba(69, 143, 246, 1);
+color:rgba(69, 143, 246, 1);
+align-items: center;
+margin-left: 117px;
+transition: 0.5s ease-in-out;
+}
+.sssssss:hover{
+    color: white;
+    background-color:rgba(69, 143, 246, 1); ;
+}
+.woed{
+    color: rgba(0, 0, 0, 1);
+
+font-family: Mulish;
+font-size: 36px;
+font-weight: 200;
+line-height: 56px;
+letter-spacing: 0%;
+text-align: left;
+text-align: center;
+padding-top: 152px;
+margin-bottom: 119px;
+}
+.list__list{
+    display: flex;
+    justify-content: space-between;
+    height: 504px;
+    width: 380px;
+    gap: 20px;
+    
+}
+.titletitle{
+    padding-left: 30px;
+    padding-top: 30px;
+    color: rgba(0, 0, 0, 1);
+padding-right: 113px;
+font-family: Mulish;
+font-size: 21px;
+font-weight: 200;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: left;
+}
+.matnmatn{
+    padding-left: 30px;
+    color: rgba(125, 121, 135, 1);
+padding-right: 84px;
+font-family: Mulish;
+font-size: 16px;
+font-weight: 200;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: left;
+}
+.linkli{
+    padding-left: 30px;
+    color: rgba(64, 137, 237, 1);
+
+font-family: Mulish;
+font-size: 17px;
+font-weight: 200;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: left;
+display: flex;
+align-items: center;
+gap: 17px;
+}
+.smyh{
+    margin-top: 99px;
+    border: 1.4px solid rgba(69, 143, 246, 1);
+border-radius: 55px;
+width: 200px;
+height: 56px;
+text-align: center;
+margin-left: 480px;
+color: rgba(69, 143, 246, 1);
+transition: 0.5s ease-in-out;
+margin-bottom: 230px;
+}
+.smyh:hover{
+     color: white;
+    background-color:rgba(69, 143, 246, 1); ;
+}
+.wrap__wrapper{
+    box-shadow: 10px 40px 50px 0px rgba(229, 233, 246, 0.4);
+background: rgba(255, 255, 255, 1);
+padding-bottom: 42px;
+}
+.linkli::after{
+    background-image: url(/images/Group\ 16.png);
+    width: 14px;
+    height: 9px;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    content:"" ;
+}
+.wr{
+    width: 1600px;
+    height: 432px;
+    background: linear-gradient(211.68deg, rgba(103, 195, 243, 1),rgba(90, 152, 242, 1) 100%);
+    padding-left: 165px;
+    padding-right: 97px;
+    padding-top: 159px;
+    padding-bottom: 131px;
+}
+.sozl{
+    width: 386px;
+    height: 84px;
+    color: rgba(255, 255, 255, 1);
+
+font-family: Mulish;
+font-size: 18px;
+font-weight: 200;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: left;
+}
+.same{
+    color: rgb(255, 255, 255);
+
+font-family: Mulish;
+font-size: 18px;
+font-weight: 200;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: left;
+align-items: center;
+text-align: center;
+
+
+
+}
+.samme{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Mulish;
+font-size: 20px;
+font-weight: 200;
+line-height: 25px;
+letter-spacing: 0%;
+text-align: left;
+padding-bottom: 20px;
+}
+.trtr{
+    display: flex;
+    justify-content: end;
+    justify-content: space-between;
+    padding-left: 756px;
+    
+    
+ 
 }
